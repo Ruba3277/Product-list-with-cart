@@ -22,76 +22,43 @@
     </section>
     <!-- Cart Section -->
     <aside class="cart-section">
-      <h2 class="cart-title">Your Cart (<span class="cart-count">0</span>)</h2>
+      <h2 class="cart-title">Your Cart (<span class="cart-count" aria-live="polite">0</span>)</h2>
        <div class="empty-cart">
         <img src="assets/images/illustration-empty-cart.svg" alt="Empty cart" class="empty-cart-image">
         <p class="empty-cart-message">Your added items will appear here</p>
        </div>
       <div class="cart-items"></div>
-      <div class="cart-total">
-        <p class="cart-total-label">Order Total</p>
-        <span class="cart-total-price">$0.00</span>
+      <div class="cart-cta">
+        <div class="cart-total">
+          <p class="cart-total-label">Order Total</p>
+          <span class="cart-total-price" >$0.00</span>
+        </div>
+        <div class="delivery-notice">
+          <img src="assets/images/icon-carbon-neutral.svg" alt="carbon-neutral-icon"  class="carbon-neutral-icon">
+          <p>This is a <strong>carbon-neutral</strong> delivery</p>
+          
+        </div>
+        <button type="button" class="confirm-order-btn">Confirm Order</button>
       </div>
-      <div class="delivery-notice">
-        <img src="assets/images/icon-carbon-neutral.svg" alt="carbon-neutral-icon"  class="carbon-neutral-icon">
-        <p>This is a <strong>carbon-neutral</strong> delivery</p>
-      </div>
-      <button type="button" class="confirm-order-btn">Confirm Order</button>
+      
     </aside> 
+    <dialog class="order-confirmation">
+      <img src="assets/images/icon-order-confirmed.svg" alt="order-confirmed tick mark">
+      <div class="confirmation-content">
+        <h2>Order Confirmed</h2>
+        <p>We hope you enjoy your food!</p>
+      </div>
+      <div class="confirmed-products">
+        <div class="confirmed-items-list"></div>
+        <div class="confirmed-total">
+          <p>Order Total</p>
+          <span class="confirmed-total-price"></span>
+        </div>
+      </div>
+    </div> 
+    <button class="new-order-btn" type="button" aria-label="">Start New Order</button>
   </main>
   <footer></footer>
   <script src="script.js"></script>
 </body>
 </html>
-<!--
-  Desserts
-
-  Waffle with Berries
-  Waffle
-  6.50
-  Add to Cart
-
-  Vanilla Bean Crème Brûlée
-  Crème Brûlée
-  7.00
-  Add to Cart
-
-  Macaron Mix of Five
-  Macaron
-  8.00
-  Add to Cart
-
-  Classic Tiramisu
-  Tiramisu
-  5.50
-  Add to Cart
-
-  Pistachio Baklava
-  Baklava
-  4.00
-  Add to Cart
-
-  Lemon Meringue Pie
-  Pie
-  5.00
-  Add to Cart
-
-  Red Velvet Cake
-  Cake
-  4.50
-  Add to Cart
-
-  Salted Caramel Brownie
-  Brownie
-  4.50
-  Add to Cart
-
-  Vanilla Panna Cotta
-  Panna Cotta
-  6.50
-  Add to Cart
-
-  Your Cart  Quantity 
-  Your added items will appear here
-
- -->
